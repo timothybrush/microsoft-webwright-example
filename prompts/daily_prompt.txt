@@ -1,2 +1,2 @@
-Prompt of the day (2026-11-28):
-Integrate Webwright into GitHub Actions
+Prompt of the day (2026-11-29):
+Create a DevOps dashboard with Webwright
